@@ -1,11 +1,19 @@
+
 name: Second Workflow
-on: push
+
+# Jab main branch par code push ya merge hoga
+on:
+  push:
+    branches:
+      - main
+
 jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
       - name: "welcome"
         run: echo "welcome to the code step by step"
+
   bye-job:
     runs-on: ubuntu-latest
     steps:
